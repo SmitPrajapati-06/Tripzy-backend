@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv
+.dev_mail
+.hypothesis
+.pytest_cache
+__pycache__
+tests
+requirements-dev.txt

@@ -1,0 +1,13 @@
+# Runtime
+fastapi==0.165.2
+uvicorn[standard]==0.56.0
+SQLAlchemy==2.1.10
+alembic==1.20.1
+psycopg[binary]==3.3.10
+pydantic==2.14.4
+pydantic-settings==2.16.4
+email-validator==2.4.0
+argon2-cffi==25.1.0
+PyJWT==2.15.1
+fpdf2==2.9.0
+uharfbuzz==0.57.0

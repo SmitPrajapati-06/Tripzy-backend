@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest==9.2.0
+httpx2==2.18.1
+hypothesis==6.170.35
+pypdf==7.3.1
